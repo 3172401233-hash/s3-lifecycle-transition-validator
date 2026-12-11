@@ -1,0 +1,20 @@
+{
+  "name": "s3-lifecycle-transition-validator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic S3 lifecycle generation fencing, one-shot restore/delete, cross-region replication and bounded-memory validator.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "check": "bash run_checks.sh",
+    "demo": "node validate.js demo",
+    "acceptance": "node validate.js acceptance --output artifacts/s3-lifecycle-acceptance-report.json",
+    "acceptance-quick": "node validate.js acceptance --quick --output artifacts/s3-lifecycle-quick-report.json",
+    "benchmark": "node validate.js benchmark --output artifacts/s3-lifecycle-performance.json"
+  },
+  "dependencies": {}
+}
